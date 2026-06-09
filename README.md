@@ -2,7 +2,7 @@
 IE 482 Robotics Industrial Engineering Project
 
 # Vision Based Sorting System Using Size and Shape Detection
-# Project Proposal
+# Initial Project Proposal
 
 Team Member:
 
